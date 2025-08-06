@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "moduleResolution": "node",
+    "target": "ES2021",
+    "checkJs": true,
+    "allowJs": true,
+    "esModuleInterop": true,          // Enables interoperability between CommonJS and ES Modules
+    "skipLibCheck": true,             // Skips type checking of declaration files
+    "strict": true                    // Enables all strict type-checking options
+  },
+  "include": ["src/**/*"],            // Adjust according to your project structure
+  "exclude": ["node_modules"]
+}
